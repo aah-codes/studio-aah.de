@@ -5783,7 +5783,6 @@ main[class] > section.lsx-m-ergebnisse.lsx-ziel { background: var(--aah-orchidee
 /* */
 .profil-info-zahlen:not(#x) { padding: 0 var(--rand-seite); }   /* „Folge mir“ bündig zum Logo */
 .um-team:not(#x) { padding-top: clamp(64px, 8vw, 120px); padding-bottom: 32px; }   /* mehr Abstand nach oben, kein leerer Raum unter der Bildquelle */
-.um-roboter { object-position: center 40%; }
 .blog-neu .sektionskopf:has(.profil-alle) { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 32px; }
 .profil-alle { margin: 0; }
 .profil-li-titel { margin: 64px var(--rand-seite) 20px; }
@@ -5935,7 +5934,7 @@ h3.fokus-titel { margin: 0; }
 .lsx-hero-knopf { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; }   /* 16 px zwischen Button und Textlink */
 /* Profil: Empfehlungen mittig wie auf Startseite und Leistungsseiten, Zeichnungen weniger angeschnitten */
 :has(> #empfehlungen) { text-align: center; }
-.um-roboter { object-fit: contain; object-position: center; background: var(--farbe-weiss); }
+.um-kachel-bild.um-roboter { object-fit: contain; object-position: center bottom; background: var(--farbe-weiss); }   /* Team-Zeichnungen ganz zeigen, volle Breite, direkt auf dem Farbfeld */
 /* Blog-Übersicht: Unterzeilen je Kategorie, Hero-Unterzeile, Spiel-Brücke */
 .blog-thema-unter { max-width: 60ch; margin: 8px 0 24px; color: var(--farbe-text-leise); font-size: var(--groesse-3); }
 .blog-unter { max-width: 52ch; margin: 16px 0 32px; font-size: var(--groesse-4); line-height: 1.4; }
