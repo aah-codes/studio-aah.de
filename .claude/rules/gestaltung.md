@@ -5,6 +5,8 @@ paths:
 ---
 # Gestaltung und Texte auf studio-aah.de
 
+**Beim Bauen gelten zusätzlich die Apple-Regeln in `apple-hig.md`** (Hierarchie, Schrift, Knöpfe, Formulare, Bewegung) – schon beim Entwurf, nicht erst bei der Prüfung.
+
 Kurzfassung der Branding-Richtlinien (Original in Betrieb: `Kunden Studio AAH/Studio AAH/branding-guidelines.md`). Herkunft und Datum jeder Regel: Archiv der alten CLAUDE.md in Betrieb (`Studio AAH/Website/archiv-claude-md/`).
 
 ## Farben
