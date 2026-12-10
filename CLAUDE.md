@@ -14,6 +14,7 @@
 ## Befehle (vom Repository-Ordner aus)
 - `bash werkzeuge/alle-erzeugen.sh` – alle Seiten-Generatoren in der richtigen Reihenfolge; nach jeder Änderung an Daten oder Vorlagen.
 - `bash werkzeuge/pruefen.sh` – Kopf und Fuß, Links, Bilder, Aktualität der erzeugten Bereiche (Meldungen zu `website/entwurf-…` ignorieren).
+- Hooks in `.claude/settings.json`: Vor dem Fertigmelden läuft `pruefen.sh` automatisch, wenn `website/` oder `werkzeuge/` geändert sind; bei Fehlern arbeitet Claude weiter. Auf dem Mac kommt eine Mitteilung, wenn Claude eine Eingabe braucht.
 - Vorschau: `.claude/launch.json` → `website`, `http://localhost:8123/`.
 - Erzeugte Bereiche nie direkt in `website/` ändern, sondern in der Quelle unter `werkzeuge/`, dann neu erzeugen. Kopf und Fuß nur in `website/index.html`. Gemeinsame Hilfsfunktionen nur in `werkzeuge/gemeinsam.py`.
 - Nach CSS- oder JS-Änderungen die Cache-Version `?v=…` überall erhöhen (`sed` über `grep -rl` in `website` und `werkzeuge`), dann alle Generatoren.
