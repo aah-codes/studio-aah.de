@@ -53,10 +53,11 @@ def favicon(text):
 
 # Sicherheit. Der Server lässt keine eigenen Header zu,
 # deshalb Content-Security-Policy und Referrer-Policy als Meta-Tag direkt nach charset (vor allen geladenen Dateien).
-# Erlaubt nur, was die Seite braucht: eigene Dateien, Formspark (Anfragen), Brevo (Newsletter, auch per fetch), YouTube nach Klick.
+# Erlaubt nur, was die Seite braucht: eigene Dateien, Formspark (Anfragen), Brevo (Newsletter, auch per fetch), YouTube nach Klick,
+# GoatCounter (Besucherzählung als Zählpixel, Ablauf in js/menue.js).
 # HSTS, nosniff, X-Frame-Options/frame-ancestors und Permissions-Policy gehen nur als Header, nicht als Meta-Tag.
 # Neuer Fremddienst → hier eintragen, sonst blockiert der Browser ihn.
-CSP = ("default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; "
+CSP = ("default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://studioaah.goatcounter.com; font-src 'self'; "
        "connect-src 'self' https://submit-form.com https://*.sibforms.com; frame-src https://www.youtube-nocookie.com; "
        "form-action 'self' https://submit-form.com https://*.sibforms.com; base-uri 'self'; object-src 'none'; "
        "upgrade-insecure-requests")

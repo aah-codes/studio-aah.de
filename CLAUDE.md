@@ -35,7 +35,7 @@
 - Breakpoints nur 400 / 600 / 768 / 900 / 1024 / 1200 px, geschrieben als `max-width: 767.98px` / `min-width: 768px`, `max-width: 900px` / `min-width: 900.02px`, `max-width: 1024px` / `min-width: 1024.02px`. Einzige Ausnahme: 1100 px für Sitemap und Weg der Projektseiten.
 - Schriften lokal aus `website/schriften/` (woff2), nichts von fremden Servern.
 - JavaScript: `js/menue.js` für alle Seiten (ein Block, nichts global), `js/referenzen.js` nur auf Projektseiten. JavaScript nur, wo es ohne nicht geht. Ohne JavaScript bleibt alles sichtbar.
-- Keine Fremddienste, Cookies, Analyse-Werkzeuge oder JavaScript-Rahmenwerke. Ausnahmen: Formspark (Anfragen), Brevo (Newsletter) und YouTube-Videos in Blogartikeln nur als Zwei-Klick-Lösung über youtube-nocookie.com; alle in der Datenschutzerklärung. Neue Dienste nur nach Annas OK und mit Eintrag dort.
+- Keine Fremddienste, Cookies, Analyse-Werkzeuge oder JavaScript-Rahmenwerke. Ausnahmen: Formspark (Anfragen), Brevo (Newsletter), GoatCounter (Besucherzählung nur als Zählpixel aus `js/menue.js`: Pfad, Link-Kennung, Herkunft; kein fremdes Skript, keine Geräteeigenschaften) und YouTube-Videos in Blogartikeln nur als Zwei-Klick-Lösung über youtube-nocookie.com; alle in der Datenschutzerklärung. Neue Dienste nur nach Annas OK und mit Eintrag dort.
 - Nur relative Pfade (Benutzername auf den beiden Macs verschieden).
 - Zugänglichkeit: sinnvolle Überschriften-Reihenfolge, Alternativtexte, sichtbarer Fokus, ausreichender Kontrast.
 

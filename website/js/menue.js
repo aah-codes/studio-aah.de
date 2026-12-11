@@ -561,4 +561,21 @@
       });
     });
   })();
+  // Besucherzählung (GoatCounter) als Zählpixel: schickt nur Seitenpfad, Kampagnen-Kennungen aus dem Link
+  // (nur utm_source, utm_medium, utm_campaign, ref – sonst nichts aus der Adresse, z. B. kein ?frage=) und die
+  // Herkunftsseite. Kein fremdes Skript, keine Cookies, nichts im Browser gespeichert, keine Bildschirmgröße oder
+  // andere Geräteeigenschaften übermittelt. Nur auf studio-aah.de, nicht für automatisierte Browser, nicht bei
+  // „Do Not Track“ oder „Global Privacy Control“. Beschrieben in der Datenschutzerklärung, Abschnitt „Besucherstatistik“.
+  (function () {
+    if (location.hostname !== 'studio-aah.de') return;
+    if (navigator.webdriver || navigator.doNotTrack === '1' || navigator.globalPrivacyControl === true) return;
+    var teile = ['p=' + encodeURIComponent(location.pathname)];
+    var adresse = new URLSearchParams(location.search), kennung = new URLSearchParams();
+    ['utm_source', 'utm_medium', 'utm_campaign', 'ref'].forEach(function (n) { if (adresse.has(n)) kennung.set(n, adresse.get(n).slice(0, 60)); });
+    if (kennung.toString()) teile.push('q=' + encodeURIComponent('?' + kennung.toString()));
+    var von = document.referrer;
+    if (von && von.indexOf(location.origin) !== 0) teile.push('r=' + encodeURIComponent(von));
+    teile.push('rnd=' + Math.random().toString(36).slice(2));
+    new Image().src = 'https://studioaah.goatcounter.com/count?' + teile.join('&');
+  })();
 })();
