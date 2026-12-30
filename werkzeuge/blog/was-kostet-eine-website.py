@@ -8,8 +8,8 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from beitrag import bauen
 
 faq=[
-("Was kostet eine einfache Website für Selbstständige?",
- "Bei STUDIO AAH! beginnt eine neue Website bei 2.450 € netto, auch als Onepager; der Launch ist enthalten. Jede Unterseite kostet 190 € mit Texten und Bildern, ein Redesign 400 € mehr."),
+("Was kostet ein Onepager?",
+ "Ein Onepager kostet bei STUDIO AAH! ab 2.450 € netto, mit Texten, Bildern und Launch. Marktüblich sind bei Agenturen 1.500 bis 4.000 € netto laut SELLWERK (August 2026) und 1.800 bis 3.000 € laut Evolix Media (September 2026). Freelancer:innen verlangen laut Evolix Media 1.000 bis 2.150 €."),
 ("Was kostet eine Website bei einer Agentur?",
  "SELLWERK und EXPERTE.de nennen für Agenturen Richtwerte zwischen 1.500 und 25.000 €. Für 5 bis 10 Unterseiten gibt SELLWERK im August 2026 3.500 bis 8.000 € netto an. Bei STUDIO AAH! beginnt eine Website mit 10 Unterseiten bei 4.350 € netto."),
 ("Was kostet eine Website im Monat?",
@@ -33,10 +33,10 @@ faq=[
 bauen('was-kostet-eine-website',
       titel='Was kostet eine Website 2027? Preise einmalig und im Monat',
       h1='Was kostet eine Website – und wie lange dauert sie?',
-      beschr='Neue Website ab 2.450 € netto, mit 10 Unterseiten ab 4.350 €. Dazu Richtwerte für Agentur und Freelancer, Hosting im Vergleich und Kosten pro Monat.',
+      beschr='Onepager ab 2.450 € netto, Website mit 10 Unterseiten ab 4.350 €. Mit marktüblichen Preisen von Agentur und Freelancer, Hosting und Kosten pro Monat.',
       datum='2026-10-13', geaendert='2026-12-30',
       bild='blog-geld-und-zeit.webp', og_bild='blog-geld-und-zeit-og.jpg',
       og_alt='Titel „Was kostet eine Website – und wie lange dauert sie?“ neben einer Figur aus Bauhaus-Grundformen mit blauem Modul und einer Uhr.',
-      keywords=["Website Kosten", "Was kostet eine Website", "Website erstellen lassen Dauer", "laufende Kosten Website", "Website Kosten Agentur", "Website Hosting Kosten", "Homepage Kosten", "Relaunch", "Webdesign Leipzig"],
+      keywords=["Website Kosten", "Was kostet eine Website", "Website erstellen lassen Dauer", "laufende Kosten Website", "Website Kosten Agentur", "Website Hosting Kosten", "Homepage Kosten", "Onepager Kosten", "Relaunch", "Webdesign Leipzig"],
       faq=faq, reihe='website-fragen', teil=1,
       about=["Website-Kosten", "Webdesign", "Hosting"])
