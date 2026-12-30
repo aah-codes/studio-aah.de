@@ -563,11 +563,24 @@
   })();
   // Besucherzählung (GoatCounter) als Zählpixel: schickt nur Seitenpfad, Kampagnen-Kennungen aus dem Link
   // (nur utm_source, utm_medium, utm_campaign, ref – sonst nichts aus der Adresse, z. B. kein ?frage=) und die
-  // Herkunftsseite. Kein fremdes Skript, keine Cookies, nichts im Browser gespeichert, keine Bildschirmgröße oder
+  // Herkunftsseite. Kein fremdes Skript, keine Cookies, für die Zählung nichts im Browser gespeichert, keine Bildschirmgröße oder
   // andere Geräteeigenschaften übermittelt. Nur auf studio-aah.de, nicht für automatisierte Browser, nicht bei
   // „Do Not Track“ oder „Global Privacy Control“. Beschrieben in der Datenschutzerklärung, Abschnitt „Besucherstatistik“.
+  // Eigene Besuche ausnehmen: Aufruf mit #nicht-zaehlen schaltet die Zählung in diesem Browser ab, erneuter Aufruf wieder an
+  // (localStorage „aah-nicht-zaehlen“, nur nach diesem Aufruf gesetzt, wird nicht gesendet).
   (function () {
     if (location.hostname !== 'studio-aah.de') return;
+    var aus = false;
+    try {
+      aus = localStorage.getItem('aah-nicht-zaehlen') === '1';
+      if (location.hash === '#nicht-zaehlen') {
+        aus = !aus;
+        if (aus) localStorage.setItem('aah-nicht-zaehlen', '1'); else localStorage.removeItem('aah-nicht-zaehlen');
+        history.replaceState(null, '', location.pathname + location.search);
+        alert(aus ? 'Besuche mit diesem Browser werden ab jetzt nicht mehr gezählt.' : 'Besuche mit diesem Browser werden wieder gezählt.');
+      }
+    } catch (e) {}
+    if (aus) return;
     if (navigator.webdriver || navigator.doNotTrack === '1' || navigator.globalPrivacyControl === true) return;
     var teile = ['p=' + encodeURIComponent(location.pathname)];
     var adresse = new URLSearchParams(location.search), kennung = new URLSearchParams();
