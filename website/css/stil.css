@@ -3875,6 +3875,11 @@ html:not(.js) .hk-zeichen { display: none; }
 .artikel-ratgeber .artikel-text h2, .artikel-ratgeber .artikel-text h2 { margin: clamp(5rem, 9vw, 7.5rem) auto 1.25rem; }
 .artikel-ratgeber .artikel-text h3 { margin: 3rem auto .75rem; }
 .artikel-ratgeber .artikel-text > ul, .artikel-ratgeber .artikel-text > ol { margin-bottom: 2rem; }
+/* Themenbereiche klar trennen: Kapitel (h2) mit viel Luft und dunkler Linie, Unterthemen (h3) größer als der Fließtext, mit Abstand und feiner Linie */
+.artikel-ratgeber .artikel-text > h2 { margin-top: clamp(7rem, 12vw, 10rem); padding-top: clamp(2rem, 3.5vw, 2.75rem); }
+.artikel-ratgeber .artikel-text > .inhalt-verzeichnis + h2 { margin-top: clamp(4.5rem, 8vw, 6rem); }
+.artikel-ratgeber .artikel-text > h3 { font-size: var(--groesse-4); line-height: 1.3; margin-top: clamp(4rem, 7vw, 5.5rem); margin-bottom: 1rem; padding-top: clamp(1.5rem, 2.5vw, 2rem); border-top: 1.5px solid var(--farbe-grau-hell); }
+.artikel-ratgeber .artikel-text > h2 + h3 { margin-top: 2rem; padding-top: 0; border-top: 0; }
 .artikel-ratgeber .artikel-text li { margin: .5em 0; }
 .artikel-ratgeber .artikel-text .tabelle-scroll { max-width: var(--lesespalte); margin: 2.5rem auto 3rem; }
 .artikel-ratgeber .grafik { margin: 3.5rem auto 4rem; }
