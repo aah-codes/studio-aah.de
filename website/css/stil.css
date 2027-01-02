@@ -3854,6 +3854,9 @@ html:not(.js) .hk-zeichen { display: none; }
 .lsx-selbst-liste p { margin: 0; line-height: 1.5; }
 .lsx-sb-link { margin-top: auto !important; padding-top: 8px; }
 .lsx-anw-extra { margin-top: 24px; padding: 28px 32px; background: var(--farbe-creme); border-radius: var(--radius-karte); }
+/* zwei Kästen nebeneinander, am Handy untereinander */
+.lsx-anw-zwei { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px; margin-top: 32px; }
+.lsx-anw-zwei > div { margin-top: 0; align-content: start; }
 .lsx-anw-extra h3 { margin: 0 0 10px; font-size: var(--groesse-4); }
 .lsx-anw-extra p { margin: 0 0 8px; max-width: 72ch; line-height: 1.5; }
 @media (max-width: 1024px) { .lsx-selbst-liste { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -5436,6 +5439,10 @@ main.lsx-muster .lsx-karte.lsx-gefragt { background: var(--aah-gelb); }
 .lsx-repro-druck { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--farbe-primaer); border: 10px solid var(--farbe-weiss); box-shadow: 0 2px 0 rgba(14, 16, 17, .08); }
 .lsx-repro-druck img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; filter: grayscale(1) contrast(1.5) brightness(1.02); mix-blend-mode: screen; }
 .lsx-repro::before { content: ""; position: absolute; z-index: 1; left: 50%; top: -14px; width: 96px; height: 26px; translate: -50% 0; rotate: -4deg; background: var(--bb-gelb); opacity: .85; }
+/* KI-Beratung: Bild groß, füllt die rechte Hälfte */
+.lsx-repro-gross .lsx-repro-druck { aspect-ratio: 1 / 1; }
+.lsx-repro-gross .lsx-repro-druck img { object-position: 17% top; }
+@media (min-width: 1024.02px) { .lsx-repro-gross { width: clamp(380px, 39.5vw, 680px); } }
 .lsx-repro-sticker { position: absolute; left: -36px; bottom: -32px; width: 96px; height: auto; rotate: -8deg; }
 @media (max-width: 1024px) { .lsx-repro { position: relative; display: block; translate: none; width: min(300px, 80%); margin: 24px 0 24px auto; right: auto; } .lsx-repro-sticker { width: 72px; left: -24px; bottom: -24px; } }
 /* Kontrast-Check */
@@ -6026,3 +6033,14 @@ main > .fw-flaeche-orchidee { padding-bottom: clamp(120px, 12vw, 200px); }
 .fw-kopf-zeichnung .lsx-titel .ko-oben .hand:not(#x) { bottom: auto; top: calc(100% - .1em); }
 @media (min-width: 768px) { .fw-kopf-zeichnung .lsx-titel .ko-oben .hand:not(#x) { max-width: 18em; } }   /* im Hero einzeilig, damit sie die Unterzeile nicht berührt */
 @media (max-width: 767.98px) { .fw-kopf-zeichnung .lsx-titel .ko-oben:not(#x) { margin-bottom: 1.6em; } }
+@media (max-width: 1024px) { .lsx-repro.lsx-repro-gross { width: min(560px, 96%); margin: 32px auto 16px; } }
+/* Preise der Leistungsseiten: Luft zwischen Überschrift und Karten */
+.lsx-muster > .lsx-pakete > .gr-h2:has(+ .lsx-karten) { margin-bottom: clamp(40px, 4.5vw, 72px); }
+.lsx-recht > #recht-titel { max-width: none; }
+/* KI-Beratung: kein grauer Text auf Papier, nur die Dachzeilen „Heute“ / „Mit dem KI-Team-Setup“ grau; kurze Zeilen */
+main.lsx-muster:has(> .lsx-recht), main.lsx-muster:has(> .lsx-recht) > section { --farbe-gedaempft: var(--farbe-dunkel); --farbe-grau: var(--farbe-dunkel); }
+.lsx-gg .lsx-gg-kopf, .lsx-gg .lsx-gg-kopf span:last-child { color: #5b5f63; }
+.lsx-gg .gr-h2 { max-width: none; }
+.lsx-gg-heute { max-width: 34ch; text-wrap: pretty; }
+.lsx-gg-dann p { max-width: 42ch; text-wrap: pretty; }
+main.lsx-muster:has(> .lsx-recht) .lsx-m-kasten .meta { font: 700 var(--groesse-3)/1.4 var(--schrift-text); letter-spacing: 0; text-transform: none; color: var(--farbe-dunkel); }

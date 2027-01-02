@@ -37,15 +37,15 @@ REDIGAT = {
     ],
     'service/ki-digitalisierung/': [
         ('style="--n:11"><span class="ohne-umbruch">KI-Beratung</span></h1>', 'style="--n:26"><span class="ohne-umbruch">KI-Beratung</span> in Leipzig: Schluss mit ' + _ko('ein bisschen rumprobieren.', 'Chats, die jedes Mal bei null anfangen.') + '<br>Wir richten Claude so ein, dass dein Team wirklich entlastet wird.</h1>'),
-        ('<p class="alt-klein">Beratung, Schulung und Umsetzung: KI mit klaren Regeln, die im Alltag wirklich entlastet – für Teams im Mittelstand und für Selbstständige.</p>', '<p class="alt-klein"><strong>Beratung, Schulung und Umsetzung.</strong> Keine abstrakte KI-Strategie, sondern ein fertiges Setup für dein Team: mit gemeinsamen Regeln, eurer Markenstimme und festen Abläufen.</p>'),
-        ('id="loesung-titel">KI ist kein Selbstzweck.</h2>', 'id="loesung-titel">KI ist kein ' + _ko('Selbstzweck.', 'Zauberstab ohne Anleitung.') + '</h2>'),
+        ('<p class="alt-klein">Beratung, Schulung und Umsetzung: KI mit klaren Regeln, die im Alltag wirklich entlastet – für Teams im Mittelstand und für Selbstständige.</p>', '<p class="alt-klein"><strong>Beratung, Schulung und Umsetzung.</strong></p>'),
+        ('<li>Kostenloses Erstgespräch</li></ul>', '</ul>'),
         ('id="anwendungen-titel">Wobei KI konkret entlastet</h2>', 'id="anwendungen-titel">Wo Claude im Büro-Alltag helfen kann</h2>'),
         ('<p class="meta">Aus meiner eigenen Praxis</p><p>Was wir dir einrichten, nutze ich selbst jeden Tag: für Projektstand, Wochenplanung, Website-Prüfungen, Angebote und Akquise.</p>', '<p class="meta">Aus meiner eigenen Praxis</p><h3 class="lsx-anw-h3">Was wir dir einrichten, läuft bei mir jeden Tag.</h3><p>Für Projektstand, Wochenplanung, Website-Prüfungen, Angebote und Akquise.</p>'),
         ('id="wege-titel">Das <span class="ohne-umbruch">KI-Team</span>-Setup</h2>', 'id="wege-titel">Kein Prompt-Sammelsurium.<br>Sondern ein Standard für <span class="ohne-umbruch">das ganze Team.</span></h2>'),
-        ('id="recht-titel"><span class="ohne-umbruch">KI-Verordnung</span>: Was gilt für dein Unternehmen?</h2>', 'id="recht-titel"><span class="ohne-umbruch">KI-Verordnung</span> (EU AI Act): Was für dein Büro <span class="ko-zitat-hand">wirklich</span> wichtig ist</h2>'),
+        ('id="recht-titel"><span class="ohne-umbruch">KI-Verordnung</span>: Was gilt für dein Unternehmen?</h2>', 'id="recht-titel"><span class="ohne-umbruch">KI-Verordnung</span> <span class="ohne-umbruch">(EU AI Act):</span><br>Was für dein Büro <span class="ko-zitat-hand">wirklich</span> wichtig ist</h2>'),
         ('id="prozess">Prozess</h2>', 'id="prozess">In vier Schritten vom Testen zum laufenden System</h2>'),
         ('id="stimmen-titel">Stimmen,<br>die zählen.</h2>', 'id="stimmen-titel">Stimmen,<br>die zählen.<span class="ko-block">Was passiert, wenn man es einfach anpackt</span></h2>'),
-        ('id="pakete-titel">Was es kostet</h2>', 'id="pakete-titel">Festpreise statt Lotterie</h2>'),
+        ('id="pakete-titel">Was es kostet</h2>', 'id="pakete-titel">Festpreise</h2>'),
         ('id="faq-titel">Ehrliche Antworten</h2>', 'id="faq-titel">' + _ko('Standard-Antworten', 'Ehrliche Antworten') + '</h2>'),
         ('id="schluss-titel">Fangen wir klein an.</h2>\n      <p class="lsx-m-schluss-text">Im kostenlosen Erstgespräch klären wir, wo du stehst<br>und was du brauchst.</p>', 'id="schluss-titel">Fangen wir klein an.</h2>\n      <p class="lsx-m-schluss-text">Im kostenlosen Erstgespräch (30 Min.) schauen wir auf eure Werkzeuge<br>und klären ehrlich, wo KI deinem Team Zeit sparen kann.</p>'),
     ],
@@ -337,8 +337,10 @@ def anwendungen(c, pre):
     <h2 class="gr-h2" id="anwendungen-titel">{esc(x['titel'])}</h2>
     <ul class="lsx-anw-liste">{karten}</ul>
 {f'    <p class="lsx-anw-hinweis">{esc(x["hinweis"])}</p>' if x.get('hinweis') else ''}
+    <div class="lsx-anw-zwei">
     <div class="lsx-anw-beleg"><p class="meta">{esc(titel)}</p><p>{esc(text)}</p></div>
 {extra}
+    </div>
   </section>'''
 
 
@@ -567,7 +569,7 @@ ZEICHNUNG = {'Markenbildung': 'stern', 'Webdesign': 'bildschirm', 'UI': 'auge', 
 # Foto im Repro-Look rechts im Hero,
 # Zeichnung klein als Sticker am Foto. Nur eigene Projektbilder.
 HERO_FOTO = {'Markenbildung': 'start/leipzig-zentrum-von-oben-640.webp', 'Webdesign': 'hero/bauer-startseite-hero.webp', 'UI': 'leistung-ui-ux-kit-640.webp',
-             'KI & Digitalisierung': 'ki-arbeits-setup-cockpit-640.webp', 'KI-Beratung': 'ki-arbeits-setup-cockpit-640.webp',
+             'KI & Digitalisierung': 'ki-arbeits-setup-cockpit-640.webp', 'KI-Beratung': 'ki-arbeits-setup-cockpit.webp',
              'Marketing & Vertrieb': 'hero/bauer-praes-01.webp', 'Druck': 'hero/kh-templates.jpg', 'Illustration & Infografik': 'hero/kh-pfau-gold.svg',
              'Animation': 'hero/spiel-animation.webp', 'Retainer': 'leistung-retainer-640.webp'}
 
@@ -578,7 +580,8 @@ def repro_bild(c, pre):
     if not foto:
         return f'    <img class="lsx-kopf-zeichnung" src="{pre}bilder/zeichnungen-sw/{z}.svg" alt="" width="400" height="400">\n' if z else ''
     sticker = f'<img class="lsx-repro-sticker" src="{pre}bilder/zeichnungen-sw/{z}.svg" alt="" width="400" height="400">' if z else ''
-    return f'    <span class="lsx-repro" aria-hidden="true"><span class="lsx-repro-druck"><img src="{pre}bilder/{foto}" alt="" loading="eager"></span></span>\n'   # Sticker global raus
+    gross = ' lsx-repro-gross' if c["titel"].startswith('KI-Beratung') else ''   # füllt die rechte Hälfte des ersten Bildschirms
+    return f'    <span class="lsx-repro{gross}" aria-hidden="true"><span class="lsx-repro-druck"><img src="{pre}bilder/{foto}" alt="" loading="eager"></span></span>\n'   # Sticker global raus
 
 
 def muster_kopf(c, m, pre):
