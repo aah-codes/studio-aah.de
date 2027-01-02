@@ -319,7 +319,7 @@
     ],
     [
      "Was kostet das?",
-     "Das KI-Team-Setup für 5 bis 20 Personen kostet 2.490 € netto zum Festpreis. Für Selbstständige und kleine Büros gibt es das KI-Arbeits-Setup für 990 € netto; bei mehr als 20 Personen beginnt der KI-Check bei 900 € netto."
+     "Das KI-Team-Setup hat einen Festpreis je Teamgröße: 2.490 € netto für 5 bis 8 Personen, 3.490 € für 9 bis 15 und 4.490 € für 16 bis 20 Personen. Für Selbstständige und kleine Büros gibt es das KI-Arbeits-Setup für 990 € netto; bei mehr als 20 Personen beginnt der KI-Check bei 900 € netto."
     ]
    ],
    "leistungen": [
@@ -378,7 +378,7 @@
     ],
     [
      "Brauchen wir auch eine Karriereseite?",
-     "Wenn du Fachkräfte suchst, ist sie meist sinnvoll: echte Einblicke in dein Team und ein kurzes Bewerbungsformular. Bei Bauer gingen seit dem Launch 13 Bewerbungen über das Formular ein (Stand: 15.10.2026)."
+     "Wenn du Fachkräfte suchst, ist sie meist sinnvoll: echte Einblicke in dein Team und ein kurzes Bewerbungsformular."
     ],
     [
      "Was kostet eine neue Website für ein Bauunternehmen?",
@@ -441,11 +441,6 @@
      "69",
      "",
      "Referenzprojekte mit eigener Seite"
-    ],
-    [
-     "13",
-     "",
-     "Bewerbungen seit dem Launch (Stand 15.10.2026)"
     ]
    ],
    "ki_bild": {

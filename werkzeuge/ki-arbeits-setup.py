@@ -32,7 +32,7 @@ def ld(seite):
     graph = [json.loads(studio.group(0)) if studio else {"@id": STUDIO_ID},
              {"@type": "Service", "@id": URL + '#leistung', "name": D['name'], "description": beschreibung, "url": URL,
               "provider": {"@id": STUDIO_ID}, "areaServed": "DE",
-              "offers": angebot(D['preis'])},
+              "offers": [{**angebot(p), "name": n} for n, p in (("5 bis 8 Personen", D['preis']), ("9 bis 15 Personen", 3490), ("16 bis 20 Personen", 4490))]},
              {"@type": "Service", "@id": URL + '#solo', "name": D['solo']['name'], "description": D['solo']['beschreibung'], "url": URL + '#ki-solo',
               "provider": {"@id": STUDIO_ID}, "areaServed": "DE", "offers": angebot(D['solo']['preis'], URL + '#ki-solo')},
              {"@type": "FAQPage", "@id": URL + '#faq', "url": URL, "inLanguage": "de",

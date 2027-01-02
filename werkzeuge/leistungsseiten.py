@@ -37,7 +37,7 @@ REDIGAT = {
     ],
     'service/ki-digitalisierung/': [
         ('style="--n:11"><span class="ohne-umbruch">KI-Beratung</span></h1>', 'style="--n:26"><span class="ohne-umbruch">KI-Beratung</span> in Leipzig: Schluss mit ' + _ko('ein bisschen rumprobieren.', 'Chats, die jedes Mal bei null anfangen.') + '<br>Wir richten Claude so ein, dass dein Team wirklich entlastet wird.</h1>'),
-        ('<p class="alt-klein">KI mit klaren Regeln, die im Alltag wirklich entlastet – für Teams im Mittelstand und für Selbstständige.</p>', '<p class="alt-klein">Keine abstrakte KI-Strategie, sondern ein fertiges Setup für dein Team: mit gemeinsamen Regeln, eurer Markenstimme und festen Abläufen.</p>'),
+        ('<p class="alt-klein">Beratung, Schulung und Umsetzung: KI mit klaren Regeln, die im Alltag wirklich entlastet – für Teams im Mittelstand und für Selbstständige.</p>', '<p class="alt-klein"><strong>Beratung, Schulung und Umsetzung.</strong> Keine abstrakte KI-Strategie, sondern ein fertiges Setup für dein Team: mit gemeinsamen Regeln, eurer Markenstimme und festen Abläufen.</p>'),
         ('id="loesung-titel">KI ist kein Selbstzweck.</h2>', 'id="loesung-titel">KI ist kein ' + _ko('Selbstzweck.', 'Zauberstab ohne Anleitung.') + '</h2>'),
         ('id="anwendungen-titel">Wobei KI konkret entlastet</h2>', 'id="anwendungen-titel">Wo Claude im Büro-Alltag helfen kann</h2>'),
         ('<p class="meta">Aus meiner eigenen Praxis</p><p>Was ich dir einrichte, nutze ich selbst jeden Tag: für Projektstand, Wochenplanung, Website-Prüfungen, Angebote und Akquise.</p>', '<p class="meta">Aus meiner eigenen Praxis</p><h3 class="lsx-anw-h3">Was ich dir einrichte, läuft bei mir jeden Tag.</h3><p>Für Projektstand, Wochenplanung, Website-Prüfungen, Angebote und Akquise.</p>'),
@@ -543,7 +543,7 @@ def auto_muster(c, g, intro):
         ab = min((e.get('preis') for e in pk if isinstance(e.get('preis'), (int, float))), default=None)
         if ab: fakten.append(f"ab {ab:,.0f} € netto".replace(',', '.'))
         mit_preis = [e for e in pk if isinstance(e.get('preis'), (int, float))]
-        preiszeile = ', '.join(f"{e['name']}{' ab' if e.get('ab', True) else ''} {e['preis']:,.0f} €".replace(',', '.') for e in mit_preis)
+        preiszeile = ', '.join(f"{e['name']}{' ab' if e.get('ab', True) or e.get('staffel') else ''} {e['preis']:,.0f} €".replace(',', '.') for e in mit_preis)
         nur_fest = bool(mit_preis) and not any(e.get('ab', True) for e in mit_preis)
     fakten.append('Kostenloses Erstgespräch')
     kurz = []

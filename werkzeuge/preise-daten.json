@@ -594,9 +594,10 @@
    "pakete": [
     {
      "id": "ki-team",
+     "staffel": true,
      "name": "KI-Team-Setup",
      "preis": 2490,
-     "wer": "Für Teams von 5 bis 20 Personen: gemeinsame Regeln, Markenstimme und Schulung.",
+     "wer": "Für 5 bis 8 Personen. 9 bis 15 Personen: 3.490 € netto, 16 bis 20 Personen: 4.490 € netto. Gemeinsame Regeln, Markenstimme und Schulung.",
      "plus": "Festpreis, enthalten:",
      "items": [
       "Workshop online oder in Leipzig",
@@ -638,7 +639,7 @@
      "ab": true
     }
    ],
-   "intro": "KI mit klaren Regeln, die im Alltag wirklich entlastet – für Teams im Mittelstand und für Selbstständige.",
+   "intro": "Beratung, Schulung und Umsetzung: KI mit klaren Regeln, die im Alltag wirklich entlastet – für Teams im Mittelstand und für Selbstständige.",
    "unterseite": "ki-digitalisierung/",
    "karte": "../bilder/leistung-ki.webp"
   },

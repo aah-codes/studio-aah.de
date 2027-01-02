@@ -371,7 +371,7 @@ ANGEBOT_ARTIKEL = {'marken-regelwerk/index.html': ['brand'], 'website-check/inde
 
 if __name__ == '__main__':
     seiten = {
-        'index.html': [('PROJEKTE', lambda: projekt_wechsel([x for x in PROJEKTE if x.get('case')], '')), ('LINKEDIN', lambda: linkedin_leiste('')), ('STIMMEN', lambda: stimmen(STIMMEN, ''))],   # „Für wen“, Blog-Karten und Kennzahlen nicht mehr auf der Startseite (Kennzahlen nur auf Über mich)
+        'index.html': [('PROJEKTE', lambda: projekt_wechsel([x for x in PROJEKTE if x.get('case')], '')), ('LINKEDIN', lambda: linkedin_leiste('')), ('STIMMEN', lambda: stimmen([{**x, 'absaetze_html': x['startseite_html']} for x in STIMMEN if x.get('startseite_html')], ''))],   # „Für wen“, Blog-Karten und Kennzahlen nicht mehr auf der Startseite (Kennzahlen nur auf Über mich)
         'profil/index.html': [('STIMMEN', lambda: stimmen(STIMMEN, '../')), ('BLOG', lambda: blog(BLOG[:4], '../', '../blog/')), ('LINKEDIN', lambda: linkedin_leiste('../')),   # Aktivitäten plus LinkedIn-Posts
                              
                               ('KENNZAHLEN', lambda: kennzahlen('fakten', '      '))],
