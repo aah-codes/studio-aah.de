@@ -14,7 +14,7 @@
   --farbe-hellgrau-2: #eee;
   --farbe-rahmen: #e8eded;
   --farbe-pflicht: #c8102e;           /* nur Pflichtfeld-Sternchen, Ausnahme von der Farbregel; 5,9: 1 auf Weiß */
-  --farbe-gedaempft: rgba(14, 16, 17, .6);
+  --farbe-gedaempft: #0e1011;   /* Nebentext: kein Grau auf Papier, schlecht lesbar; Abstufung über Größe und Schnitt */
   --farbe-gedaempft-invers: rgba(255, 255, 255, .7);
   --farbe-creme: #eeece7;            /* Flächen, Plakatgrund */
   --farbe-grau-hell: #d6d8d9;
@@ -842,7 +842,7 @@ main.mit-faden { position: relative; }
 .wr-leiste li.fertig button { border-top-color: var(--farbe-dunkel); }
 .wr-leiste li.aktiv button { border-top-color: var(--farbe-primaer); }
 .wr-leiste li.aktiv .wr-nm { color: var(--farbe-primaer); }
-.wr-leiste li.zu button { cursor: default; opacity: .45; }
+.wr-leiste li.zu button { cursor: default; opacity: .7; }
 .wr-leiste-mobil { display: none; }
 .wr-schritt:focus { outline: none; }
 .wr-dach { margin-bottom: 8px; }
@@ -4504,7 +4504,6 @@ body.stil-b { background: var(--farbe-weiss) url(../bilder/papier/papier-a.webp)
 .v-raeume .button:active, .v-raeume .button-zweit:active { box-shadow: none; }
 .v-raeume .meta::before { background: currentColor !important; }
 /* Lesbarkeit: auf farbigen Wänden kein Grau, sondern volles Dunkel; kein Versatz unter Fließtext-nahen Überschriften */
-.v-raeume { --farbe-gedaempft: rgba(14, 16, 17, .86); }   /* Pink auf Petrol nur 2,6: 1 */
 
 
 /* Raum 1, Kopf: Studiowand in Blau, Fotos im Riso-Druck (Blau auf Papier, Raster), pinke Sonne und gemaltes Funkeln */
