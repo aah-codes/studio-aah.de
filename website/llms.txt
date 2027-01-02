@@ -1,6 +1,6 @@
 # STUDIO AAH!
 
-> Markenbildung, Webdesign und KI-Beratung aus Leipzig für den Mittelstand: Anna Härtelt begleitet neue Websites und Relaunch von der Analyse bis zum Launch.
+> KI-Beratung, Webdesign und Markenbildung aus Leipzig für den Mittelstand: damit dein Team Zeit spart und deine Website Auftraggeber und Fachkräfte überzeugt.
 
 Kontakt: info@studio-aah.de, Gießerstraße 75, 04229 Leipzig.
 
@@ -9,7 +9,7 @@ Kontakt: info@studio-aah.de, Gießerstraße 75, 04229 Leipzig.
 - [Markenbildung in Leipzig: Marke, Logo & Corporate Design](https://studio-aah.de/service/markenbildung/): Markenbildung bei STUDIO AAH! in Leipzig: Basic ab 850 €, Medium mit Logo ab 2.500 €, Premium ab 4.500 € (netto). Festpreis nach kostenlosem Erstgespräch.
 - [Webdesign in Leipzig: Website erstellen lassen](https://studio-aah.de/service/webdesign/): Webdesign bei STUDIO AAH! in Leipzig: neue Website ab 2.450 € (auch als Onepager), Redesign ab 2.850 €, jede Unterseite 190 € (netto). WordPress (Kadence).
 - [UX-Design in Leipzig: benutzerfreundliche Software und Websites](https://studio-aah.de/service/ui-ux/): UX-Design für benutzerfreundliche Software und Websites, aus Leipzig: Audit Pro ab 2.900 €, Redesign ab 4.500 € (netto). Festpreis nach kostenlosem Erstgespräch.
-- [KI-Beratung in Leipzig: Claude für dein Team einrichten](https://studio-aah.de/service/ki-digitalisierung/): KI-Beratung aus Leipzig: Wir richten Claude für dein Team ein, mit gemeinsamen Regeln, Markenstimme, fünf Skills und Schulung. KI-Team-Setup ab 2.490 € netto, für Selbstständige das KI-Arbeits-Setup.
+- [KI-Beratung in Leipzig: Claude für dein Team einrichten](https://studio-aah.de/service/ki-digitalisierung/): KI-Beratung aus Leipzig: Beratung, Schulung und Umsetzung. Wir richten Claude für dein Team ein, mit gemeinsamen Regeln. KI-Team-Setup ab 2.490 € netto.
 - [Marketing & Vertrieb in Leipzig: LinkedIn & Inhalte](https://studio-aah.de/service/marketing-vertrieb/): Marketing & Vertrieb bei STUDIO AAH! in Leipzig: LinkedIn ab 500 €, Post-Vorlagen ab 400 €, Fachartikel ab 300 €, Webinar ab 850 € (netto). Einzeln buchbar.
 - [Druck & Printdesign in Leipzig](https://studio-aah.de/service/druck/): Druck und Printdesign bei STUDIO AAH! in Leipzig: Visitenkarte ab 195 €, Flyer oder Postkarte ab 290 €, Präsentation ab 1.200 € (netto).
 - [Illustration & Infografik in Leipzig](https://studio-aah.de/service/illustration-infografik/): Illustrationen, Icons und Infografiken von STUDIO AAH! in Leipzig, die komplexe Inhalte auf einen Blick verständlich machen. Preis auf Anfrage.
@@ -66,9 +66,9 @@ Kontakt: info@studio-aah.de, Gießerstraße 75, 04229 Leipzig.
 - [Was bringt ein Corporate Design? Nutzen und Ersparnis am Beispiel Leipzig](https://studio-aah.de/blog/was-bringt-ein-corporate-design/): Was bringt ein Corporate Design, und was spart es? Am Beispiel der Stadt Leipzig: offengelegte Kosten, Nutzen, Ersparnis und ein Rechenbeispiel für kleine Unternehmen.
 - [Agentische Markensysteme: Warum das Marken-PDF ausgedient hat](https://studio-aah.de/blog/agentische-markensysteme/): Was ein agentisches Markensystem ist, was hineingehört und wie ein Unternehmen im Mittelstand mit einer einzigen Markendatei für die KI anfängt.
 
-## Über mich
+## Studio
 
-- [Über mich: Anna Härtelt, Designerin aus Leipzig](https://studio-aah.de/profil/): Anna Härtelt, Gründerin von STUDIO AAH! in Leipzig: UX/UI-Designerin, Strategin und Webentwicklerin, Studium Freie Kunst an der Bauhaus-Universität Weimar.
+- [Studio und Gründerin Anna Härtelt in Leipzig](https://studio-aah.de/profil/): Anna Härtelt, Gründerin von STUDIO AAH! in Leipzig: UX/UI-Designerin, Strategin und Webentwicklerin, Studium Freie Kunst an der Bauhaus-Universität Weimar.
 
 ## Kontakt
 

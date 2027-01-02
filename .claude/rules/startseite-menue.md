@@ -33,7 +33,7 @@ Hero `.hl` → Über mich kurz (Intro, darunter „Wo es gerade hakt“ als drei
 - Letzter Abschnitt der Startseite: nur der blaue Website-Check-Block „Fit für 2027? Finden wir es heraus.“ mit Namen aus dem Hero.
 
 ## Menü
-- Hauptmenü am Desktop mittig zwischen Logo und Button: Leistungen · Branchen · Projekte (Adresse `/referenzen/`) · Über mich · Aktuelles (Adresse `/blog/`).
+- Hauptmenü am Desktop mittig zwischen Logo und Button: Leistungen · KI-Beratung (ab 1220 px) · Branchen · Projekte (Adresse `/referenzen/`) · Studio (Adresse `/profil/`) · Aktuelles (Adresse `/blog/`).
 - Mega-Menüs „Leistungen“ und „Branchen“ (`js/menue.js`, `aria-controls`), über die Inhaltsbreite, mit Bauhaus-Icons (`mm-mit-icon`, 31 px). Menüpunkte in Manrope 600, 18 px, ohne Unterzeile; Karten rechts beige (`mm-karte-beige`) nur mit Dachzeile, Titel (Anton) und Button.
 - Leistungen: Kernkompetenzen (Markenbildung, Webdesign, KI-Beratung) · Feste Angebote in der Reihenfolge Marken-Regelwerk, Website-Check, KI-Team-Setup, Retainer · Weitere Leistungen (UI/UX, Marketing & Vertrieb, Employer Branding, Druck, Animation, Illustration & Infografik).
 - Branchen-Menü rechts mit dem KI-Team-Setup als Angebot. Mega- und Mobilmenü der Branchen stehen von Hand in `index.html`.

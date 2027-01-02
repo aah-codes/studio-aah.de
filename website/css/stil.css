@@ -2681,7 +2681,9 @@ body:has(.kr-neu) .sticky-rechner, body:has([data-anfrage="Projektanfrage"]) .st
 @media (min-width: 1024.02px) {
   body:has(main.wc) .kopf { position: sticky; }
   .kopf-nav > ul { position: absolute; left: 50%; transform: translateX(-50%); }
+  .kopf-nav > ul > li { white-space: nowrap; }
 }
+@media (max-width: 1219.98px) { .nav-ki { display: none; } }   /* schmale Laptops: KI-Beratung steht dort unter „Leistungen“ */
 /* Abschlussbox der Website-Check-Seite zentriert */
 .wc .preis-schluss .schluss-karte { text-align: center; }
 .wc .preis-schluss .schluss-karte .meta { justify-content: center; }

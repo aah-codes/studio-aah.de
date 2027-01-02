@@ -404,8 +404,10 @@
       else if (ziel !== start && hier.startsWith(ziel)) a.setAttribute('aria-current', 'true');
     });
     if (hier.startsWith(`${start}service/`)) {
-      document.querySelector('.mm-toggle')?.classList.add('aktiv');
-      document.querySelector('.kopf-mobil .mobil-unter > summary')?.classList.add('aktiv');
+      // KI-Beratung hat einen eigenen Menüpunkt (am schmalen Laptop ausgeblendet): dann nur diesen markieren
+      const ki = document.querySelector('.nav-ki a[aria-current]');
+      if (!ki || !ki.offsetParent) document.querySelector('.mm-toggle')?.classList.add('aktiv');
+      if (!ki) document.querySelector('.kopf-mobil .mobil-unter > summary')?.classList.add('aktiv');
     }
   })();
 

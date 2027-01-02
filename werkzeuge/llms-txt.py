@@ -9,7 +9,7 @@ BASIS = 'https://studio-aah.de'
 GRUPPEN = [  # (erster Pfadteil, Überschrift); alles andere unter „Weitere Seiten“
     ('service', 'Leistungen'), ('website-check', 'Feste Angebote'), ('marken-regelwerk', 'Feste Angebote'),
     ('ki-arbeits-setup', 'Feste Angebote'), ('preise', 'Feste Angebote'), ('branchen', 'Branchen'),
-    ('fuer-wen', 'Für wen'), ('referenzen', 'Projekte'), ('blog', 'Blog'), ('profil', 'Über mich'),
+    ('fuer-wen', 'Für wen'), ('referenzen', 'Projekte'), ('blog', 'Blog'), ('profil', 'Studio'),
     ('kontakt', 'Kontakt'),
 ]
 OHNE = ('impressum', 'datenschutz')  # Pflichtseiten am Ende unter „Optional“
